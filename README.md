@@ -7,7 +7,7 @@ and tests that with a regression.
 ## Data
 - **PhonePe Pulse**: district-wise transaction counts for Q1 2026 (github.com/PhonePe/pulse). Check the licence in that repo.
 - **Census of India 2011**: district population and urban/rural split (Table A-1).
-- **District literacy rates, Census 2011**: from Kaggle (user satyampd).
+- **District literacy rates, Census 2011**: Kaggle dataset by satyampd (https://www.kaggle.com/datasets/satyampd/india-literacy-data-district-wise)
 
 ## What I did
 1. Pulled the transaction count for every district from the PhonePe Pulse JSON files (783 districts).
