@@ -1,7 +1,7 @@
-# Does literacy or urbanisation explain where PhonePe is used more? A district-level look at India
+# Does literacy or urbanisation explain where UPI (PhonePe) is used more? A district-level look at India
 
 I wanted to see whether districts with higher literacy or a larger urban population use
-PhonePe more. This project puts PhonePe's district transaction data next to the 2011 Census
+UPI (only PhonePe) more. This project puts PhonePe's district transaction data next to the 2011 Census
 and tests that with a regression.
 
 ## Data
