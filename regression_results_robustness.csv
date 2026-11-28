@@ -1,0 +1,13 @@
+model,var,coef,se,p,pct_per_1pt,R2,n
+"A Full, clustered SE",literacy,-0.0225,0.0094,0.0175,-2.2205,0.1581,636
+"A Full, clustered SE",urban_pct,0.0195,0.0034,0.0,1.969,0.1581,636
+"B Full + state FE, clustered",literacy,0.0047,0.0047,0.3256,0.4661,0.7088,636
+"B Full + state FE, clustered",urban_pct,0.0179,0.0021,0.0,1.8048,0.7088,636
+C Drop Delhi,literacy,-0.0221,0.0093,0.0181,-2.1817,0.1277,627
+C Drop Delhi,urban_pct,0.0182,0.0036,0.0,1.836,0.1277,627
+D Drop Delhi + state FE,literacy,0.0044,0.0048,0.3491,0.4458,0.7124,627
+D Drop Delhi + state FE,urban_pct,0.0179,0.0021,0.0,1.8053,0.7124,627
+E Drop Northeast,literacy,-0.012,0.0093,0.1961,-1.1909,0.152,552
+E Drop Northeast,urban_pct,0.016,0.0031,0.0,1.6154,0.152,552
+F Stable-count states,literacy,-0.0234,0.012,0.0507,-2.3086,0.1955,145
+F Stable-count states,urban_pct,0.013,0.0053,0.0134,1.3086,0.1955,145
